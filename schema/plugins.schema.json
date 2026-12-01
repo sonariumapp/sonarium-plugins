@@ -1,0 +1,144 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "https://raw.githubusercontent.com/NuclearPlayer/plugin-registry/master/schema/plugins.schema.json",
+  "title": "Nuclear Plugin Registry",
+  "description": "Schema for the Nuclear plugin registry index",
+  "type": "object",
+  "required": [
+    "plugins"
+  ],
+  "properties": {
+    "$schema": {
+      "type": "string",
+      "description": "Reference to this schema"
+    },
+    "version": {
+      "type": "number",
+      "description": "Schema version number"
+    },
+    "plugins": {
+      "type": "array",
+      "description": "List of registered plugins",
+      "items": {
+        "$ref": "#/$defs/plugin"
+      }
+    }
+  },
+  "additionalProperties": false,
+  "$defs": {
+    "plugin": {
+      "type": "object",
+      "description": "A plugin entry in the registry",
+      "required": [
+        "id",
+        "name",
+        "description",
+        "author",
+        "repo",
+        "addedAt"
+      ],
+      "anyOf": [
+        { "required": ["category"] },
+        { "required": ["categories"] }
+      ],
+      "properties": {
+        "id": {
+          "type": "string",
+          "description": "Unique identifier, must match the plugin's package.json name",
+          "pattern": "^[a-z0-9]([a-z0-9-]*[a-z0-9])?$",
+          "minLength": 2,
+          "maxLength": 64
+        },
+        "name": {
+          "type": "string",
+          "description": "Display name shown in the plugin store",
+          "minLength": 1,
+          "maxLength": 64
+        },
+        "description": {
+          "type": "string",
+          "description": "Short description of what your plugin does",
+          "minLength": 10,
+          "maxLength": 200
+        },
+        "author": {
+          "type": "string",
+          "description": "Your name or username",
+          "minLength": 1,
+          "maxLength": 64
+        },
+        "repo": {
+          "type": "string",
+          "description": "Github repository in owner/repo format",
+          "pattern": "^[a-zA-Z0-9_.-]+/[a-zA-Z0-9_.-]+$"
+        },
+        "category": {
+          "type": "string",
+          "description": "Plugin category",
+          "enum": [
+            "streaming",
+            "metadata",
+            "lyrics",
+            "scrobbling",
+            "dashboard",
+            "playlists",
+            "discovery",
+            "other"
+          ]
+        },
+        "categories": {
+          "type": "array",
+          "description": "Plugin categories (replaces category)",
+          "items": {
+            "type": "string",
+            "enum": [
+              "streaming",
+              "metadata",
+              "lyrics",
+              "scrobbling",
+              "dashboard",
+              "playlists",
+              "discovery",
+              "other"
+            ]
+          },
+          "minItems": 1,
+          "uniqueItems": true
+        },
+        "version": {
+          "type": "string",
+          "description": "Latest released version",
+          "pattern": "^[0-9]+\\.[0-9]+\\.[0-9]"
+        },
+        "downloadUrl": {
+          "type": "string",
+          "description": "Direct download URL for the latest plugin.zip",
+          "format": "uri"
+        },
+        "sha256": {
+          "type": "string",
+          "description": "SHA-256 hash of the plugin.zip at downloadUrl",
+          "pattern": "^[a-f0-9]{64}$"
+        },
+        "tags": {
+          "type": "array",
+          "description": "Optional searchable tags",
+          "items": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 32,
+            "pattern": "^[a-z0-9-]+$"
+          },
+          "maxItems": 10,
+          "uniqueItems": true
+        },
+        "addedAt": {
+          "type": "string",
+          "description": "ISO 8601 datetime when the plugin was added to the registry",
+          "format": "date-time"
+        }
+      },
+      "additionalProperties": false
+    }
+  }
+}

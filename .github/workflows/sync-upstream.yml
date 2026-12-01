@@ -1,0 +1,44 @@
+name: sync upstream registry
+
+on:
+  schedule:
+    - cron: "0 */6 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+
+      - name: sync upstream + builtins
+        run: node scripts/sync.mjs
+
+      - name: validate result
+        run: node -e "
+          const r = require('./plugins.json');
+          if (!Array.isArray(r.plugins) || r.plugins.length === 0) throw new Error('empty registry');
+          for (const p of r.plugins) {
+            if (!p.id || !p.name || !p.author || !p.repo) throw new Error('invalid entry: ' + JSON.stringify(p.id));
+          }
+          console.log('ok: ' + r.plugins.length + ' plugins');
+        "
+
+      - name: commit if changed
+        run: |
+          if [ -n "$(git status --porcelain plugins.json)" ]; then
+            git config user.name "sonarium-registry-bot"
+            git config user.email "sonarium-registry-bot@users.noreply.github.com"
+            git add plugins.json
+            git commit -m "chore(sync): sync upstream plugin registry"
+            git push
+          else
+            echo "nothing to commit"
+          fi

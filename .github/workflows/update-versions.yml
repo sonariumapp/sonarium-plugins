@@ -1,0 +1,74 @@
+name: Update plugin versions
+
+on:
+  schedule:
+    - cron: '0 */6 * * *'
+  workflow_dispatch:
+
+jobs:
+  update:
+    name: Check for new plugin releases
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+      pull-requests: write
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup pnpm
+        uses: pnpm/action-setup@v4
+        with:
+          version: 9
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: 'pnpm'
+
+      - name: Install Copilot CLI
+        run: npm install -g @github/copilot
+
+      - name: Install dependencies
+        run: pnpm install --frozen-lockfile
+
+      - name: Configure git
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+
+      - name: Update versions
+        env:
+          GH_TOKEN: ${{ github.token }}
+          COPILOT_GITHUB_TOKEN: ${{ secrets.COPILOT_PAT }}
+        run: pnpm tsx scripts/update-versions.ts
+
+      - name: Commit and push
+        id: commit
+        if: ${{ !cancelled() }}
+        run: |
+          git add plugins.json
+          git diff --cached --quiet && echo "changed=false" >> "$GITHUB_OUTPUT" && exit 0
+          git commit -m "Update plugin versions"
+          git push
+          echo "changed=true" >> "$GITHUB_OUTPUT"
+
+      - name: Tag release
+        id: tag
+        if: ${{ !cancelled() && steps.commit.outputs.changed == 'true' }}
+        run: |
+          major=$(jq -r '.version' plugins.json)
+          tag="${major}.0.$(date +%s)"
+          git tag "$tag"
+          git push origin "$tag"
+          echo "major=$major" >> "$GITHUB_OUTPUT"
+
+      - name: Purge jsDelivr cache
+        if: ${{ !cancelled() && steps.tag.outcome == 'success' }}
+        uses: gacts/purge-jsdelivr-cache@v1
+        with:
+          url: |
+            https://cdn.jsdelivr.net/gh/NuclearPlayer/plugin-registry@${{ steps.tag.outputs.major }}/plugins.json
+            https://cdn.jsdelivr.net/gh/NuclearPlayer/plugin-registry@master/plugins.json
