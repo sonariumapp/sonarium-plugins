@@ -1,8 +1,8 @@
 {
   "$schema": "http://json-schema.org/draft-07/schema#",
   "$id": "https://raw.githubusercontent.com/NuclearPlayer/plugin-registry/master/schema/plugins.schema.json",
-  "title": "Nuclear Plugin Registry",
-  "description": "Schema for the Nuclear plugin registry index",
+  "title": "Sonarium Plugin Registry",
+  "description": "Schema for the sonarium plugin registry index (builtins + upstream nuclear sync, android prebuilts)",
   "type": "object",
   "required": [
     "plugins"
@@ -38,8 +38,16 @@
         "addedAt"
       ],
       "anyOf": [
-        { "required": ["category"] },
-        { "required": ["categories"] }
+        {
+          "required": [
+            "category"
+          ]
+        },
+        {
+          "required": [
+            "categories"
+          ]
+        }
       ],
       "properties": {
         "id": {
@@ -136,6 +144,30 @@
           "type": "string",
           "description": "ISO 8601 datetime when the plugin was added to the registry",
           "format": "date-time"
+        },
+        "android": {
+          "type": "object",
+          "description": "Android-prebuilt variant: separate zip verified for sonarium android builds",
+          "additionalProperties": false,
+          "properties": {
+            "version": {
+              "type": "string",
+              "description": "Android variant version"
+            },
+            "downloadUrl": {
+              "type": "string",
+              "format": "uri",
+              "description": "Android variant zip url"
+            },
+            "sha256": {
+              "type": "string",
+              "description": "Android variant zip sha256"
+            }
+          }
+        },
+        "androidReady": {
+          "type": "boolean",
+          "description": "Curated flag: verified working on sonarium android builds"
         }
       },
       "additionalProperties": false
