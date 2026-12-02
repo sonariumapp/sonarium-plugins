@@ -1,5 +1,18 @@
 {
   "ignore": [],
-  "patch": {},
+  "patch": {
+    "nuclear-mini-player": {
+      "platforms": [
+        "desktop"
+      ],
+      "description": "Floating desktop mini player window"
+    },
+    "nuclear-plugin-mediasession": {
+      "platforms": [
+        "desktop"
+      ],
+      "description": "Desktop media session integration; sonarium android has native media3"
+    }
+  },
   "add": []
 }

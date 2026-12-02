@@ -279,7 +279,7 @@
     {
       "id": "nuclear-plugin-mediasession",
       "name": "MediaSession",
-      "description": "Exposes Nuclear's playback to your desktop's media controls.",
+      "description": "Desktop media session integration; sonarium android has native media3",
       "author": "rkben",
       "repo": "rkben/nuclear-plugin-mediasession",
       "category": "other",
@@ -290,7 +290,10 @@
       "version": "0.1.0",
       "downloadUrl": "https://github.com/rkben/nuclear-plugin-mediasession/releases/download/v0.1.0/plugin.zip",
       "addedAt": "2026-06-15T00:00:00Z",
-      "sha256": "fdc99225a17b8b74cae173d9c083fb927c709132784a0a721f8f8f2660d1fac4"
+      "sha256": "fdc99225a17b8b74cae173d9c083fb927c709132784a0a721f8f8f2660d1fac4",
+      "platforms": [
+        "desktop"
+      ]
     },
     {
       "id": "nuclear-plugin-youtube-liked-songs-sync",
@@ -379,7 +382,7 @@
     {
       "id": "nuclear-mini-player",
       "name": "Mini Player",
-      "description": "Floating mini player with synced lyrics from LRCLib, Netease, Kugou, Genius, and OVH, plus resizable UI, ambient artwork glow, and media key support",
+      "description": "Floating desktop mini player window",
       "author": "visadaking",
       "repo": "visadaking/nuclear-mini-player",
       "categories": [
@@ -396,7 +399,10 @@
       "version": "1.9.4",
       "downloadUrl": "https://github.com/visadaking/nuclear-mini-player/releases/download/v1.9.4/plugin.zip",
       "addedAt": "2026-09-06T00:00:00Z",
-      "sha256": "1323d741e94bc2e0302393bb3c9f3c82178624d9225a9c85fc3d304765a70491"
+      "sha256": "1323d741e94bc2e0302393bb3c9f3c82178624d9225a9c85fc3d304765a70491",
+      "platforms": [
+        "desktop"
+      ]
     },
     {
       "id": "nuclear-plugin-lrclib",

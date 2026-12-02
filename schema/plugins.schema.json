@@ -168,6 +168,17 @@
         "androidReady": {
           "type": "boolean",
           "description": "Curated flag: verified working on sonarium android builds"
+        },
+        "platforms": {
+          "type": "array",
+          "description": "Target platforms. Default: desktop + android. desktop-only plugins are hidden in the android app.",
+          "items": {
+            "type": "string",
+            "enum": [
+              "desktop",
+              "android"
+            ]
+          }
         }
       },
       "additionalProperties": false
