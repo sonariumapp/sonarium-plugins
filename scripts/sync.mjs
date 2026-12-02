@@ -75,7 +75,13 @@ const run = async () => {
   );
   const builtinEntries = (builtins.plugins ?? []).map(applyOverride);
 
-  const plugins = [...builtinEntries, ...upstreamPlugins, ...localOnly];
+  // builtins win over upstream for the same id
+  const seen = new Set();
+  const plugins = [...builtinEntries, ...upstreamPlugins, ...localOnly].filter((p) => {
+    if (seen.has(p.id)) return false;
+    seen.add(p.id);
+    return true;
+  });
 
   const out = {
     $schema: './schema/plugins.schema.json',
