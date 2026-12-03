@@ -8,6 +8,9 @@
  *   3. sonarium-overrides.json — ignore/patch/add
  *
  * output: plugins.json in the app's marketplace schema.
+ *
+ * every plugin is desktop + android by default; sonarium-overrides.json
+ * pins genuinely desktop-only plugins (mini player, mediasession).
  */
 
 import fs from 'node:fs';
@@ -60,6 +63,13 @@ const applyOverride = (plugin) => {
   return patch ? { ...plugin, ...patch } : plugin;
 };
 
+// mobile-capable by default: platforms only stay desktop-only when an
+// override pins them there, upstream never sets the field
+const withDefaultPlatforms = (plugin) =>
+  Array.isArray(plugin.platforms) && plugin.platforms.length > 0
+    ? plugin
+    : { ...plugin, platforms: ['desktop', 'android'] };
+
 const run = async () => {
   const upstream = await fetchUpstream();
   const upstreamIds = new Set(upstream.plugins.map((p) => p.id));
@@ -77,11 +87,13 @@ const run = async () => {
 
   // builtins win over upstream for the same id
   const seen = new Set();
-  const plugins = [...builtinEntries, ...upstreamPlugins, ...localOnly].filter((p) => {
-    if (seen.has(p.id)) return false;
-    seen.add(p.id);
-    return true;
-  });
+  const plugins = [...builtinEntries, ...upstreamPlugins, ...localOnly]
+    .filter((p) => {
+      if (seen.has(p.id)) return false;
+      seen.add(p.id);
+      return true;
+    })
+    .map(withDefaultPlatforms);
 
   const out = {
     $schema: './schema/plugins.schema.json',
