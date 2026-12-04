@@ -60,15 +60,15 @@ jobs:
         if: ${{ !cancelled() && steps.commit.outputs.changed == 'true' }}
         run: |
           major=$(jq -r '.version' plugins.json)
-          tag="${major}.0.$(date +%s)"
+          tag="${major}.$(date +%s)"
           git tag "$tag"
           git push origin "$tag"
-          echo "major=$major" >> "$GITHUB_OUTPUT"
+          echo "tag=$tag" >> "$GITHUB_OUTPUT"
 
       - name: Purge jsDelivr cache
         if: ${{ !cancelled() && steps.tag.outcome == 'success' }}
         uses: gacts/purge-jsdelivr-cache@v1
         with:
           url: |
-            https://cdn.jsdelivr.net/gh/NuclearPlayer/plugin-registry@${{ steps.tag.outputs.major }}/plugins.json
-            https://cdn.jsdelivr.net/gh/NuclearPlayer/plugin-registry@master/plugins.json
+            https://cdn.jsdelivr.net/gh/sonariumapp/sonarium-plugins@${{ steps.tag.outputs.tag }}/plugins.json
+            https://cdn.jsdelivr.net/gh/sonariumapp/sonarium-plugins@master/plugins.json

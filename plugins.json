@@ -303,52 +303,6 @@
       ]
     },
     {
-      "id": "nuclear-plugin-bandcamp-dashboard",
-      "name": "Bandcamp Dashboard",
-      "description": "Browse Bandcamp's Album of the Day, New & Notable releases, and Bandcamp Weekly radio shows",
-      "author": "chrislueders",
-      "repo": "chrislueders/nuclear-plugin-bandcamp-dashboard",
-      "category": "dashboard",
-      "categories": [
-        "dashboard"
-      ],
-      "tags": [
-        "bandcamp",
-        "dashboard",
-        "discovery",
-        "radio",
-        "album-of-the-day"
-      ],
-      "version": "0.1.1",
-      "downloadUrl": "https://github.com/chrislueders/nuclear-plugin-bandcamp-dashboard/releases/download/v0.1.1/plugin-bandcamp-dashboard-0.1.1.zip",
-      "addedAt": "2026-05-13T00:00:00Z",
-      "sha256": "61d71e207ca1fd934009362c4db5bcf0bbcba356ee8c02f9838642ddb388a989",
-      "platforms": [
-        "desktop",
-        "android"
-      ]
-    },
-    {
-      "id": "nuclear-plugin-youtube-liked-songs-sync",
-      "name": "Youtube Liked Songs Sync",
-      "description": "Syncs YouTube Music Liked Songs to Nuclear local playlists",
-      "author": "esershnr",
-      "repo": "esershnr/nuclear-plugin-youtube-liked-songs-sync",
-      "category": "playlists",
-      "categories": [
-        "playlists"
-      ],
-      "tags": [],
-      "version": "0.1.0",
-      "downloadUrl": "https://github.com/esershnr/nuclear-plugin-youtube-liked-songs-sync/releases/download/v0.1.0/plugin.zip",
-      "addedAt": "2026-07-29T00:00:00Z",
-      "sha256": "df3e352cdfa449a9122b6b8ec81fde4a3381e1e49f2074d447f018b745d63e9c",
-      "platforms": [
-        "desktop",
-        "android"
-      ]
-    },
-    {
       "id": "nuclear-plugin-soundcloud-dashboard",
       "name": "SoundCloud Dashboard",
       "description": "Charts and editorial picks from SoundCloud, or your own likes, follows, listening history and personalised recommendations",
@@ -370,32 +324,6 @@
       "downloadUrl": "https://github.com/dasim427/nuclear-plugin-soundcloud-dashboard/releases/download/v0.6.0/plugin.zip",
       "addedAt": "2026-08-02T00:00:00Z",
       "sha256": "ac49ed5bad7936702820036f3de03ac21621efce1388efd429f9f11ebcbf4a1d",
-      "platforms": [
-        "desktop",
-        "android"
-      ]
-    },
-    {
-      "id": "nuclear-plugin-netease",
-      "name": "NetEase Cloud Music",
-      "description": "Search, browse, and stream music from NetEase Cloud Music using yt-dlp",
-      "author": "nukeop",
-      "repo": "NuclearPlayer/nuclear-plugin-netease",
-      "categories": [
-        "metadata",
-        "streaming"
-      ],
-      "tags": [
-        "netease",
-        "chinese",
-        "metadata",
-        "streaming",
-        "yt-dlp"
-      ],
-      "version": "0.1.1",
-      "downloadUrl": "https://github.com/NuclearPlayer/nuclear-plugin-netease/releases/download/v0.1.1/plugin.zip",
-      "addedAt": "2026-08-15T00:00:00Z",
-      "sha256": "b67a81659a1c7d32bb967369d4d09e1f2f909afbd86732c7e18ad144a3331cd8",
       "platforms": [
         "desktop",
         "android"
@@ -551,34 +479,6 @@
       ]
     },
     {
-      "id": "nuclear-plugin-spotify-home",
-      "name": "Home & Liked Songs for Spotify",
-      "description": "Spotify home in Nuclear: your Daily Mixes, new releases from your artists, Top 50 charts and Liked Songs as sidebar tabs, plus content for the Dashboard",
-      "author": "Takayom1",
-      "repo": "Takayom1/nuclear-plugin-spotify-sync",
-      "category": "dashboard",
-      "categories": [
-        "dashboard",
-        "playlists"
-      ],
-      "tags": [
-        "spotify",
-        "liked-songs",
-        "daily-mix",
-        "charts",
-        "new-releases",
-        "dashboard"
-      ],
-      "addedAt": "2026-09-22T00:00:00Z",
-      "version": "1.0.0",
-      "downloadUrl": "https://github.com/Takayom1/nuclear-plugin-spotify-sync/releases/download/v1.0.0/plugin.zip",
-      "sha256": "429092db0d55065fa24f261d17f3d0a5b9c7ed9d087840b3eee79400a36c85e2",
-      "platforms": [
-        "desktop",
-        "android"
-      ]
-    },
-    {
       "id": "nuclear-txt-queue",
       "name": "TXT Queue",
       "description": "Import songs from a TXT file into the Nuclear Player queue",
@@ -636,31 +536,6 @@
       ]
     },
     {
-      "id": "nuclear-plugin-spotify-account-sync",
-      "name": "Spotify Account Sync",
-      "description": "Sync public Spotify profile playlists and playlist URLs into Nuclear with no login or API keys required",
-      "author": "ivan-petrovich1",
-      "repo": "ivan-petrovich1/nuclear-plugin-spotify-account-sync",
-      "category": "playlists",
-      "categories": [
-        "playlists"
-      ],
-      "tags": [
-        "spotify",
-        "playlists",
-        "sync",
-        "import"
-      ],
-      "addedAt": "2026-11-27T00:00:00Z",
-      "version": "1.0.1",
-      "downloadUrl": "https://github.com/ivan-petrovich1/nuclear-plugin-spotify-account-sync/releases/download/v1.0.1/plugin.zip",
-      "sha256": "9041d8a1e461b6db615b1507704596bec72d5a99d57b5fca14b65197e5ec760e",
-      "platforms": [
-        "desktop",
-        "android"
-      ]
-    },
-    {
       "id": "nuclear-plugin-personalized-dashboard",
       "name": "Personalized Dashboard",
       "description": "Personalized music dashboard built from your playlists, favorites, and listening activity — recommendations, artist shelves, similar artists, mixes, and Forgotten Gem",
@@ -683,33 +558,6 @@
       "version": "1.1.0",
       "downloadUrl": "https://github.com/ivan-petrovich1/nuclear-plugin-personalized-dashboard/releases/download/v1.1.0/plugin.zip",
       "sha256": "e0d4234368c0b130b1ad4561da70018e09f9742eead5683970002b37871b8712",
-      "platforms": [
-        "desktop",
-        "android"
-      ]
-    },
-    {
-      "id": "nuclear-mini-player-mobile",
-      "name": "Mini Player Mobile",
-      "description": "Mobile-friendly mini player with synced lyrics, queue/playlists, theme sync, and resilient host-API integration.",
-      "author": "visadaking",
-      "repo": "visadaking/nuclear-mini-player-mobile",
-      "category": "lyrics",
-      "categories": [
-        "lyrics",
-        "other"
-      ],
-      "tags": [
-        "mini-player",
-        "mobile",
-        "lyrics",
-        "synced-lyrics",
-        "queue"
-      ],
-      "addedAt": "2026-12-01T00:00:00Z",
-      "version": "1.0.0-beta.0",
-      "downloadUrl": "https://github.com/ivan-petrovich1/nuclear-mini-player-mobile/releases/download/v1.0.0-beta.0/plugin.zip",
-      "sha256": "38d98a342d9f2d497cee6c13230a0e428139778c31c3ca47398780b277262207",
       "platforms": [
         "desktop",
         "android"

@@ -1,8 +1,14 @@
 {
   "ignore": [
     "nuclear-mini-player",
+    "nuclear-mini-player-mobile",
+    "nuclear-plugin-bandcamp-dashboard",
     "nuclear-plugin-mediasession",
-    "nuclear-plugin-mini-lyrics"
+    "nuclear-plugin-mini-lyrics",
+    "nuclear-plugin-netease",
+    "nuclear-plugin-spotify-account-sync",
+    "nuclear-plugin-spotify-home",
+    "nuclear-plugin-youtube-liked-songs-sync"
   ],
   "patch": {},
   "add": []
