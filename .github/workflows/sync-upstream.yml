@@ -22,14 +22,15 @@ jobs:
         run: node scripts/sync.mjs
 
       - name: validate result
-        run: node -e "
-          const r = require('./plugins.json');
-          if (!Array.isArray(r.plugins) || r.plugins.length === 0) throw new Error('empty registry');
+        run: |
+          node -e '
+          const r = require("./plugins.json");
+          if (!Array.isArray(r.plugins) || r.plugins.length === 0) throw new Error("empty registry");
           for (const p of r.plugins) {
-            if (!p.id || !p.name || !p.author || !p.repo) throw new Error('invalid entry: ' + JSON.stringify(p.id));
+            if (!p.id || !p.name || !p.author || !p.repo) throw new Error("invalid entry " + JSON.stringify(p.id));
           }
-          console.log('ok: ' + r.plugins.length + ' plugins');
-        "
+          console.log("ok: " + r.plugins.length + " plugins");
+          '
 
       - name: commit if changed
         run: |
