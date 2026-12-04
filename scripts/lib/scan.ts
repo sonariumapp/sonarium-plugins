@@ -6,6 +6,13 @@ import { strFromU8, unzipSync, type Unzipped } from "fflate";
 import { downloadZip } from "./download";
 import type { Hold, Release } from "./types";
 
+export class ScannerUnavailableError extends Error {
+  constructor(message: string) {
+    super(message);
+    this.name = "ScannerUnavailableError";
+  }
+}
+
 type Verdict = {
   verdict: "clean" | "suspicious";
   findings: { category: string; description: string }[];
@@ -37,8 +44,9 @@ function parseVerdict(reply: string): Hold | undefined {
 }
 
 function runCopilot(prompt: string): Hold | undefined {
-  return parseVerdict(
-    execFileSync(
+  let reply: string;
+  try {
+    reply = execFileSync(
       "copilot",
       [
         "-s",
@@ -48,8 +56,15 @@ function runCopilot(prompt: string): Hold | undefined {
         "--available-tools=none",
       ],
       { input: prompt, encoding: "utf-8" }
-    )
-  );
+    );
+  } catch (err) {
+    // Copilot can be unavailable (policy, missing token, outage). Never publish
+    // an unscanned release, but do not fail the whole registry sync either.
+    throw new ScannerUnavailableError(
+      (err as Error).message.split("\n")[0] || "copilot scan unavailable"
+    );
+  }
+  return parseVerdict(reply);
 }
 
 function scanRelease(version: string, zip: Uint8Array): Hold | undefined {
