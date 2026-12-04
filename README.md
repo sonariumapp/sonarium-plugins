@@ -16,5 +16,12 @@ the app points here, not at upstream. we control what ships.
 3. the app's marketplace fetches the new list on next launch
 4. built-in plugins get their updates from their own release urls, auto-applied
 
+## community plugins
+
+community submissions live in
+[sonarium-community-plugins](https://github.com/sonariumapp/sonarium-community-plugins).
+that repo builds the zip, checks the manifest/code and publishes
+`community-plugins.json`; this sync merges it into `plugins.json`.
+
 ## adding a sonarium plugin
 add an entry to builtins.json following the schema in schema/.

@@ -24,6 +24,8 @@ const root = path.resolve(here, '..');
 
 const UPSTREAM_RAW =
   'https://raw.githubusercontent.com/NuclearPlayer/plugin-registry/master/plugins.json';
+const COMMUNITY_RAW =
+  'https://raw.githubusercontent.com/sonariumapp/sonarium-community-plugins/main/community-plugins.json';
 const LOCAL = path.join(root, 'plugins.json');
 const BUILTINS = path.join(root, 'builtins.json');
 const OVERRIDES = path.join(root, 'sonarium-overrides.json');
@@ -44,6 +46,24 @@ const required = (p) =>
   typeof p.repo === 'string' &&
   /^[^/]+\/[^/]+$/.test(p.repo) &&
   typeof p.addedAt === 'string';
+
+const fetchCommunity = async () => {
+  try {
+    const res = await fetch(COMMUNITY_RAW, {
+      headers: { 'User-Agent': 'sonarium-plugins-sync' },
+      signal: AbortSignal.timeout(15000),
+    });
+    if (!res.ok) {
+      console.warn(`community registry unavailable: HTTP ${res.status}`);
+      return { plugins: [] };
+    }
+    const registry = await res.json();
+    return Array.isArray(registry.plugins) ? registry : { plugins: [] };
+  } catch (error) {
+    console.warn(`community registry unavailable: ${error.message}`);
+    return { plugins: [] };
+  }
+};
 
 const fetchUpstream = async () => {
   const res = await fetch(UPSTREAM_RAW, {
@@ -73,7 +93,10 @@ const withDefaultPlatforms = (plugin) =>
     : { ...plugin, platforms: ['desktop', 'android'] };
 
 const run = async () => {
-  const upstream = await fetchUpstream();
+  const [upstream, community] = await Promise.all([
+    fetchUpstream(),
+    fetchCommunity(),
+  ]);
   const upstreamIds = new Set(upstream.plugins.map((p) => p.id));
 
   const ignored = new Set(overrides.ignore ?? []);
@@ -86,10 +109,20 @@ const run = async () => {
     (p) => !upstreamIds.has(p.id) && !ignored.has(p.id),
   );
   const builtinEntries = (builtins.plugins ?? []).map(applyOverride);
+  const communityPlugins = (community.plugins ?? [])
+    .filter((p) => !ignored.has(p.id))
+    .map(applyOverride)
+    .filter((p) => required(p) || (console.warn(`skip invalid community plugin: ${p.id}`), false))
+    .map(withDefaultPlatforms);
 
-  // builtins win over upstream for the same id
+  // builtins win over upstream, upstream wins over community
   const seen = new Set();
-  const plugins = [...builtinEntries, ...upstreamPlugins, ...localOnly]
+  const plugins = [
+    ...builtinEntries,
+    ...upstreamPlugins,
+    ...communityPlugins,
+    ...localOnly,
+  ]
     .filter((p) => {
       if (seen.has(p.id)) return false;
       seen.add(p.id);
