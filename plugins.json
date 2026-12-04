@@ -329,25 +329,6 @@
       ]
     },
     {
-      "id": "nuclear-plugin-mediasession",
-      "name": "MediaSession",
-      "description": "Desktop media session integration; sonarium android has native media3",
-      "author": "rkben",
-      "repo": "rkben/nuclear-plugin-mediasession",
-      "category": "other",
-      "categories": [
-        "other"
-      ],
-      "tags": [],
-      "version": "0.1.0",
-      "downloadUrl": "https://github.com/rkben/nuclear-plugin-mediasession/releases/download/v0.1.0/plugin.zip",
-      "addedAt": "2026-06-15T00:00:00Z",
-      "sha256": "fdc99225a17b8b74cae173d9c083fb927c709132784a0a721f8f8f2660d1fac4",
-      "platforms": [
-        "desktop"
-      ]
-    },
-    {
       "id": "nuclear-plugin-youtube-liked-songs-sync",
       "name": "Youtube Liked Songs Sync",
       "description": "Syncs YouTube Music Liked Songs to Nuclear local playlists",
@@ -445,31 +426,6 @@
       "platforms": [
         "desktop",
         "android"
-      ]
-    },
-    {
-      "id": "nuclear-mini-player",
-      "name": "Mini Player",
-      "description": "Floating desktop mini player window",
-      "author": "visadaking",
-      "repo": "visadaking/nuclear-mini-player",
-      "categories": [
-        "lyrics",
-        "other"
-      ],
-      "tags": [
-        "lyrics",
-        "mini-player",
-        "synced-lyrics",
-        "lrclib",
-        "media-controls"
-      ],
-      "version": "1.9.4",
-      "downloadUrl": "https://github.com/visadaking/nuclear-mini-player/releases/download/v1.9.4/plugin.zip",
-      "addedAt": "2026-09-06T00:00:00Z",
-      "sha256": "1323d741e94bc2e0302393bb3c9f3c82178624d9225a9c85fc3d304765a70491",
-      "platforms": [
-        "desktop"
       ]
     },
     {
@@ -705,32 +661,6 @@
       ]
     },
     {
-      "id": "nuclear-plugin-mini-lyrics",
-      "name": "Mini Lyrics Player",
-      "description": "Live synced lyric ticker bar docked above Nuclear's player bar with click-to-open lyrics, bar toggle, and LRCLIB fallback",
-      "author": "ivan-petrovich1",
-      "repo": "ivan-petrovich1/nuclear-plugin-mini-lyrics",
-      "category": "lyrics",
-      "categories": [
-        "lyrics",
-        "other"
-      ],
-      "tags": [
-        "lyrics",
-        "synced-lyrics",
-        "lrclib",
-        "player-bar"
-      ],
-      "addedAt": "2026-11-27T00:00:00Z",
-      "version": "1.0.1",
-      "downloadUrl": "https://github.com/ivan-petrovich1/nuclear-plugin-mini-lyrics/releases/download/v1.0.1/plugin.zip",
-      "sha256": "60a2176e1ff6449d48ca3cea6d1157370b75063c9d8d6eea0aba57c9995442d1",
-      "platforms": [
-        "desktop",
-        "android"
-      ]
-    },
-    {
       "id": "nuclear-plugin-personalized-dashboard",
       "name": "Personalized Dashboard",
       "description": "Personalized music dashboard built from your playlists, favorites, and listening activity — recommendations, artist shelves, similar artists, mixes, and Forgotten Gem",
@@ -778,7 +708,7 @@
       ],
       "addedAt": "2026-12-01T00:00:00Z",
       "version": "1.0.0-beta.0",
-      "downloadUrl": "https://github.com/visadaking/nuclear-mini-player-mobile/releases/download/v1.0.0-beta.0/plugin.zip",
+      "downloadUrl": "https://github.com/ivan-petrovich1/nuclear-mini-player-mobile/releases/download/v1.0.0-beta.0/plugin.zip",
       "sha256": "38d98a342d9f2d497cee6c13230a0e428139778c31c3ca47398780b277262207",
       "platforms": [
         "desktop",

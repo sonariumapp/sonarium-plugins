@@ -9,8 +9,10 @@
  *
  * output: plugins.json in the app's marketplace schema.
  *
- * every plugin is desktop + android by default; sonarium-overrides.json
- * pins genuinely desktop-only plugins (mini player, mediasession).
+ * the sonarium registry only ships mobile-capable plugins. desktop-only
+ * plugins (floating mini player, desktop media session) and the desktop
+ * lyric overlay are ignored in sonarium-overrides.json, and every remaining
+ * entry is marked desktop + android.
  */
 
 import fs from 'node:fs';
@@ -63,8 +65,8 @@ const applyOverride = (plugin) => {
   return patch ? { ...plugin, ...patch } : plugin;
 };
 
-// mobile-capable by default: platforms only stay desktop-only when an
-// override pins them there, upstream never sets the field
+// mobile-capable by default: this registry only ships plugins that work in
+// the Android app, so every entry advertises android support
 const withDefaultPlatforms = (plugin) =>
   Array.isArray(plugin.platforms) && plugin.platforms.length > 0
     ? plugin
