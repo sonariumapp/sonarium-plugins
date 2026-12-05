@@ -506,7 +506,7 @@
     {
       "id": "nuclear-plugin-subsonic",
       "name": "Subsonic",
-      "description": "Your Subsonic/OpenSubsonic library (Navidrome, Gonic, Airsonic\u2026): search, streaming, lyrics, dashboard, discovery, synced playlists and favorites, scrobbling.",
+      "description": "Your Subsonic/OpenSubsonic library (Navidrome, Gonic, Airsonic…): search, streaming, lyrics, dashboard, discovery, synced playlists and favorites, scrobbling.",
       "author": "cbrunie",
       "repo": "cbrunie/nuclear-plugin-subsonic",
       "category": "streaming",
@@ -538,7 +538,7 @@
     {
       "id": "nuclear-plugin-personalized-dashboard",
       "name": "Personalized Dashboard",
-      "description": "Personalized music dashboard built from your playlists, favorites, and listening activity \u2014 recommendations, artist shelves, similar artists, mixes, and Forgotten Gem",
+      "description": "Personalized music dashboard built from your playlists, favorites, and listening activity — recommendations, artist shelves, similar artists, mixes, and Forgotten Gem",
       "author": "ivan-petrovich1",
       "repo": "ivan-petrovich1/nuclear-plugin-personalized-dashboard",
       "category": "dashboard",
