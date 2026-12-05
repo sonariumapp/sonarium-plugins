@@ -19,7 +19,7 @@ the app points here, not at upstream. we control what ships.
 ## community plugins
 
 community submissions live in
-[sonarium-community-plugins](https://github.com/sonariumapp/sonarium-community-plugins).
+[sonarium-community-plugins](https://git.cafe/sonariumapp/sonarium-community-plugins).
 that repo builds the zip, checks the manifest/code and publishes
 `community-plugins.json`; this sync merges it into `plugins.json`.
 
