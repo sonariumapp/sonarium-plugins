@@ -506,7 +506,7 @@
     {
       "id": "nuclear-plugin-subsonic",
       "name": "Subsonic",
-      "description": "Your Subsonic/OpenSubsonic library (Navidrome, Gonic, Airsonic\u2026): search, streaming, lyrics, dashboard, discovery, synced playlists and favorites, scrobbling.",
+      "description": "Your Subsonic/OpenSubsonic library (Navidrome, Gonic, Airsonic…): search, streaming, lyrics, dashboard, discovery, synced playlists and favorites, scrobbling.",
       "author": "cbrunie",
       "repo": "cbrunie/nuclear-plugin-subsonic",
       "category": "streaming",
@@ -530,34 +530,6 @@
       "version": "0.6.2",
       "downloadUrl": "https://github.com/cbrunie/nuclear-plugin-subsonic/releases/download/v0.6.2/plugin.zip",
       "sha256": "d1efdb923d8e107d034361b1934058508b034299f7171006e4c60d9f71d356be",
-      "platforms": [
-        "desktop",
-        "android"
-      ]
-    },
-    {
-      "id": "nuclear-plugin-personalized-dashboard",
-      "name": "Personalized Dashboard",
-      "description": "Personalized music dashboard built from your playlists, favorites, and listening activity \u2014 recommendations, artist shelves, similar artists, mixes, and Forgotten Gem",
-      "author": "ivan-petrovich1",
-      "repo": "ivan-petrovich1/nuclear-plugin-personalized-dashboard",
-      "category": "dashboard",
-      "categories": [
-        "dashboard",
-        "discovery"
-      ],
-      "tags": [
-        "dashboard",
-        "discovery",
-        "recommendations",
-        "for-you",
-        "mixes",
-        "radio"
-      ],
-      "addedAt": "2026-11-28T00:00:00Z",
-      "version": "1.1.0",
-      "downloadUrl": "https://github.com/ivan-petrovich1/nuclear-plugin-personalized-dashboard/releases/download/v1.1.0/plugin.zip",
-      "sha256": "e0d4234368c0b130b1ad4561da70018e09f9742eead5683970002b37871b8712",
       "platforms": [
         "desktop",
         "android"
