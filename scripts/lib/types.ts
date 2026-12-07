@@ -7,6 +7,7 @@ export type Plugin = {
   category: string;
   categories?: string[];
   tags?: string[];
+  icon?: { type: "link"; link: string };
   version?: string;
   downloadUrl?: string;
   sha256?: string;

@@ -11,6 +11,139 @@
     "nuclear-plugin-spotify-home",
     "nuclear-plugin-youtube-liked-songs-sync"
   ],
-  "patch": {},
+  "patch": {
+    "nuclear-plugin-youtube": {
+      "icon": {
+        "type": "link",
+        "link": "https://www.youtube.com/s/desktop/26a583e4/img/favicon_144x144.png"
+      }
+    },
+    "nuclear-plugin-discogs": {
+      "icon": {
+        "type": "link",
+        "link": "https://upload.wikimedia.org/wikipedia/commons/6/69/Discogs_record_icon.svg"
+      }
+    },
+    "nuclear-plugin-bandcamp": {
+      "icon": {
+        "type": "link",
+        "link": "https://s4.bcbits.com/img/favicon/apple-touch-icon.png"
+      }
+    },
+    "nuclear-plugin-soundcloud": {
+      "icon": {
+        "type": "link",
+        "link": "https://a-v2.sndcdn.com/assets/images/sc-icons/favicon-2cadd14bdb.ico"
+      }
+    },
+    "nuclear-plugin-something": {
+      "icon": {
+        "type": "link",
+        "link": "https://storage.googleapis.com/pr-newsroom-wp/1/2023/05/Spotify_Primary_Logo_RGB_Green.png"
+      }
+    },
+    "nuclear-plugin-deezer-dashboard": {
+      "icon": {
+        "type": "link",
+        "link": "https://raw.githubusercontent.com/NuclearPlayer/nuclear-plugin-deezer-dashboard/master/assets/icon.png"
+      }
+    },
+    "nuclear-plugin-musicbrainz": {
+      "icon": {
+        "type": "link",
+        "link": "https://musicbrainz.org/static/images/entity/artist.svg"
+      }
+    },
+    "nuclear-plugin-listenbrainz-dashboard": {
+      "icon": {
+        "type": "link",
+        "link": "https://listenbrainz.org/static/img/listenbrainz-logo.svg"
+      }
+    },
+    "nuclear-plugin-lastfm": {
+      "icon": {
+        "type": "link",
+        "link": "https://www.last.fm/static/images/lastfm_avatar_twitter.52a5d69a85ac.png"
+      }
+    },
+    "nuclear-plugin-youtube-playlists": {
+      "icon": {
+        "type": "link",
+        "link": "https://www.youtube.com/s/desktop/26a583e4/img/favicon_144x144.png"
+      }
+    },
+    "nuclear-plugin-khinsider": {
+      "icon": {
+        "type": "link",
+        "link": "https://www.google.com/s2/favicons?domain=khinsider.com&sz=128"
+      }
+    },
+    "nuclear-plugin-omnisource": {
+      "icon": {
+        "type": "link",
+        "link": "https://github.com/chrislueders.png?size=128"
+      }
+    },
+    "nuclear-plugin-soundcloud-dashboard": {
+      "icon": {
+        "type": "link",
+        "link": "https://a-v2.sndcdn.com/assets/images/sc-icons/favicon-2cadd14bdb.ico"
+      }
+    },
+    "nucleartube": {
+      "icon": {
+        "type": "link",
+        "link": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA1MTIgNTEyIiB3aWR0aD0iMTAwJSIgaGVpZ2h0PSIxMDAlIj4KICA8ZGVmcz4KICAgIDwhLS0gQmFja2dyb3VuZCBHcmFkaWVudCAtLT4KICAgIDxsaW5lYXJHcmFkaWVudCBpZD0ibnRCZyIgeDE9IjAlIiB5MT0iMCUiIHgyPSIxMDAlIiB5Mj0iMTAwJSI+CiAgICAgIDxzdG9wIG9mZnNldD0iMCUiIHN0b3AtY29sb3I9IiMxMjE2MUYiIC8+CiAgICAgIDxzdG9wIG9mZnNldD0iNTAlIiBzdG9wLWNvbG9yPSIjMEEwRDE0IiAvPgogICAgICA8c3RvcCBvZmZzZXQ9IjEwMCUiIHN0b3AtY29sb3I9IiMwNTA3MEEiIC8+CiAgICA8L2xpbmVhckdyYWRpZW50PgoKICAgIDwhLS0gWW91VHViZSBDcmltc29uIEdyYWRpZW50IC0tPgogICAgPGxpbmVhckdyYWRpZW50IGlkPSJ5dEdyYWQiIHgxPSIwJSIgeTE9IjAlIiB4Mj0iMTAwJSIgeTI9IjEwMCUiPgogICAgICA8c3RvcCBvZmZzZXQ9IjAlIiBzdG9wLWNvbG9yPSIjRkYxRTI3IiAvPgogICAgICA8c3RvcCBvZmZzZXQ9IjEwMCUiIHN0b3AtY29sb3I9IiNDNDAwMDgiIC8+CiAgICA8L2xpbmVhckdyYWRpZW50PgoKICAgIDwhLS0gTnVjbGVhciBDeWFuL05lb24gR3JhZGllbnQgLS0+CiAgICA8bGluZWFyR3JhZGllbnQgaWQ9Im51Y2xlYXJDeWFuIiB4MT0iMCUiIHkxPSIwJSIgeDI9IjEwMCUiIHkyPSIxMDAlIj4KICAgICAgPHN0b3Agb2Zmc2V0PSIwJSIgc3RvcC1jb2xvcj0iIzAwRjVENCIgLz4KICAgICAgPHN0b3Agb2Zmc2V0PSIxMDAlIiBzdG9wLWNvbG9yPSIjMDBCNEQ4IiAvPgogICAgPC9saW5lYXJHcmFkaWVudD4KCiAgICA8IS0tIEdsb3cgRmlsdGVyIC0tPgogICAgPGZpbHRlciBpZD0ibmVvbkdsb3ciIHg9Ii0yMCUiIHk9Ii0yMCUiIHdpZHRoPSIxNDAlIiBoZWlnaHQ9IjE0MCUiPgogICAgICA8ZmVHYXVzc2lhbkJsdXIgc3RkRGV2aWF0aW9uPSI4IiByZXN1bHQ9ImJsdXIiIC8+CiAgICAgIDxmZU1lcmdlPgogICAgICAgIDxmZU1lcmdlTm9kZSBpbj0iYmx1ciIgLz4KICAgICAgICA8ZmVNZXJnZU5vZGUgaW49IlNvdXJjZUdyYXBoaWMiIC8+CiAgICAgIDwvZmVNZXJnZT4KICAgIDwvZmlsdGVyPgoKICAgIDwhLS0gU2hhZG93IGZvciBDZW50ZXIgU2hpZWxkIC0tPgogICAgPGZpbHRlciBpZD0iY2VudGVyU2hhZG93IiB4PSItMjAlIiB5PSItMjAlIiB3aWR0aD0iMTQwJSIgaGVpZ2h0PSIxNDAlIj4KICAgICAgPGZlRHJvcFNoYWRvdyBkeD0iMCIgZHk9IjEyIiBzdGREZXZpYXRpb249IjE2IiBmbG9vZC1jb2xvcj0iIzAwMDAwMCIgZmxvb2Qtb3BhY2l0eT0iMC42IiAvPgogICAgPC9maWx0ZXI+CiAgPC9kZWZzPgoKICA8IS0tIFNxdWlyY2xlIEJhc2UgQ2FudmFzIC0tPgogIDxyZWN0IHg9IjI0IiB5PSIyNCIgd2lkdGg9IjQ2NCIgaGVpZ2h0PSI0NjQiIHJ4PSIxMDgiIGZpbGw9InVybCgjbnRCZykiIHN0cm9rZT0iIzFGMjkzRCIgc3Ryb2tlLXdpZHRoPSI0IiAvPgoKICA8IS0tIE51Y2xlYXIgQXRvbWljIE9yYml0IDEgKEFuZ2xlIDMwIGRlZykgLS0+CiAgPGcgdHJhbnNmb3JtPSJyb3RhdGUoMzAgMjU2IDI1NikiIGZpbHRlcj0idXJsKCNuZW9uR2xvdykiPgogICAgPGVsbGlwc2UgY3g9IjI1NiIgY3k9IjI1NiIgcng9IjE4OCIgcnk9IjY0IiBmaWxsPSJub25lIiBzdHJva2U9InVybCgjbnVjbGVhckN5YW4pIiBzdHJva2Utd2lkdGg9IjgiIG9wYWNpdHk9IjAuODUiIHN0cm9rZS1kYXNoYXJyYXk9IjI0IDEyIiAvPgogICAgPCEtLSBFbGVjdHJvbiBQYXJ0aWNsZSAtLT4KICAgIDxjaXJjbGUgY3g9IjQ0NCIgY3k9IjI1NiIgcj0iMTAiIGZpbGw9IiMwMEY1RDQiIC8+CiAgICA8Y2lyY2xlIGN4PSI0NDQiIGN5PSIyNTYiIHI9IjE2IiBmaWxsPSIjMDBGNUQ0IiBvcGFjaXR5PSIwLjMiIC8+CiAgPC9nPgoKICA8IS0tIE51Y2xlYXIgQXRvbWljIE9yYml0IDIgKEFuZ2xlIC0zMCBkZWcpIC0tPgogIDxnIHRyYW5zZm9ybT0icm90YXRlKC0zMCAyNTYgMjU2KSIgZmlsdGVyPSJ1cmwoI25lb25HbG93KSI+CiAgICA8ZWxsaXBzZSBjeD0iMjU2IiBjeT0iMjU2IiByeD0iMTg4IiByeT0iNjQiIGZpbGw9Im5vbmUiIHN0cm9rZT0idXJsKCNudWNsZWFyQ3lhbikiIHN0cm9rZS13aWR0aD0iOCIgb3BhY2l0eT0iMC44NSIgc3Ryb2tlLWRhc2hhcnJheT0iMjQgMTIiIC8+CiAgICA8IS0tIEVsZWN0cm9uIFBhcnRpY2xlIC0tPgogICAgPGNpcmNsZSBjeD0iNjgiIGN5PSIyNTYiIHI9IjEwIiBmaWxsPSIjMDBGNUQ0IiAvPgogICAgPGNpcmNsZSBjeD0iNjgiIGN5PSIyNTYiIHI9IjE2IiBmaWxsPSIjMDBGNUQ0IiBvcGFjaXR5PSIwLjMiIC8+CiAgPC9nPgoKICA8IS0tIE51Y2xlYXIgQXRvbWljIE9yYml0IDMgKEhvcml6b250YWwgOTAgZGVnKSAtLT4KICA8ZyB0cmFuc2Zvcm09InJvdGF0ZSg5MCAyNTYgMjU2KSIgZmlsdGVyPSJ1cmwoI25lb25HbG93KSI+CiAgICA8ZWxsaXBzZSBjeD0iMjU2IiBjeT0iMjU2IiByeD0iMTg4IiByeT0iNjQiIGZpbGw9Im5vbmUiIHN0cm9rZT0idXJsKCNudWNsZWFyQ3lhbikiIHN0cm9rZS13aWR0aD0iOCIgb3BhY2l0eT0iMC40IiAvPgogIDwvZz4KCiAgPCEtLSBDZW50ZXIgWW91VHViZSBUdWJlIEJhZGdlIChSb3VuZGVkIFJlY3QpIC0tPgogIDxyZWN0IHg9IjE0NCIgeT0iMTY4IiB3aWR0aD0iMjI0IiBoZWlnaHQ9IjE3NiIgcng9IjQ4IiBmaWxsPSJ1cmwoI3l0R3JhZCkiIGZpbHRlcj0idXJsKCNjZW50ZXJTaGFkb3cpIiBzdHJva2U9IiNGRkZGRkYiIHN0cm9rZS13aWR0aD0iMyIgc3Ryb2tlLW9wYWNpdHk9IjAuMTUiIC8+CgogIDwhLS0gUGxheSBUcmlhbmdsZSBTeW1ib2wgLS0+CiAgPHBhdGggZD0iTSAyMzAgMjE2IEwgMzAyIDI1NiBMIDIzMCAyOTYgWiIgZmlsbD0iI0ZGRkZGRiIgLz4KCiAgPCEtLSBOdWNsZWFyIENvcmUgRW5lcmd5IERvdHMgKFRvcCBhbmQgQm90dG9tKSAtLT4KICA8Y2lyY2xlIGN4PSIyNTYiIGN5PSIxMTYiIHI9IjYiIGZpbGw9IiMwMEY1RDQiIG9wYWNpdHk9IjAuOCIgLz4KICA8Y2lyY2xlIGN4PSIyNTYiIGN5PSIzOTYiIHI9IjYiIGZpbGw9IiMwMEY1RDQiIG9wYWNpdHk9IjAuOCIgLz4KPC9zdmc+Cg=="
+      }
+    },
+    "nuclear-plugin-lrclib": {
+      "icon": {
+        "type": "link",
+        "link": "https://raw.githubusercontent.com/NuclearPlayer/nuclear-plugin-lrclib/master/assets/icon.png"
+      }
+    },
+    "nuclear-plugin-kugou": {
+      "icon": {
+        "type": "link",
+        "link": "https://raw.githubusercontent.com/NuclearPlayer/nuclear-plugin-kugou/master/assets/icon.png"
+      }
+    },
+    "nuclear-plugin-lrc-red": {
+      "icon": {
+        "type": "link",
+        "link": "https://raw.githubusercontent.com/NuclearPlayer/nuclear-plugin-lrc-red/master/assets/icon.png"
+      }
+    },
+    "nuclear-plugin-qq-music": {
+      "icon": {
+        "type": "link",
+        "link": "https://raw.githubusercontent.com/NuclearPlayer/nuclear-plugin-qq-music/master/assets/icon.png"
+      }
+    },
+    "nuclear-plugin-monochrome": {
+      "icon": {
+        "type": "link",
+        "link": "https://raw.githubusercontent.com/NuclearPlayer/nuclear-plugin-monochrome/master/assets/icon.png"
+      }
+    },
+    "nuclear-txt-queue": {
+      "icon": {
+        "type": "link",
+        "link": "https://github.com/EvgenchikS2.png?size=128"
+      }
+    },
+    "nuclear-plugin-subsonic": {
+      "icon": {
+        "type": "link",
+        "link": "https://raw.githubusercontent.com/cbrunie/nuclear-plugin-subsonic/main/icon.png"
+      }
+    },
+    "nuclear-plugin-hello-world": {
+      "icon": {
+        "type": "link",
+        "link": "https://sonariumapp.github.io/sonarium.svg"
+      }
+    }
+  },
   "add": []
 }

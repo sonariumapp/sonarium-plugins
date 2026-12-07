@@ -22,6 +22,10 @@
       "addedAt": "2026-01-28T00:00:00Z",
       "sha256": "fae0d5697f6ac2ac3bf446a436336fe7dbf41f25d891279f2ae62c58a4f2ef9e",
       "androidReady": true,
+      "icon": {
+        "type": "link",
+        "link": "https://www.youtube.com/s/desktop/26a583e4/img/favicon_144x144.png"
+      },
       "platforms": [
         "desktop",
         "android"
@@ -46,6 +50,10 @@
       "addedAt": "2026-01-27T00:00:00Z",
       "sha256": "86320681ff21b4eb45d44aa55bac272eef00bf29e0286f3a956fa5c8819abaec",
       "androidReady": true,
+      "icon": {
+        "type": "link",
+        "link": "https://upload.wikimedia.org/wikipedia/commons/6/69/Discogs_record_icon.svg"
+      },
       "platforms": [
         "desktop",
         "android"
@@ -71,6 +79,10 @@
       "downloadUrl": "https://github.com/NuclearPlayer/nuclear-plugin-bandcamp/releases/download/v1.1.3/plugin.zip",
       "addedAt": "2026-02-12T00:00:00Z",
       "sha256": "4021d690242144397d38473720f99f926844b68e6ffe6c2331272c50dfd2d37b",
+      "icon": {
+        "type": "link",
+        "link": "https://s4.bcbits.com/img/favicon/apple-touch-icon.png"
+      },
       "platforms": [
         "desktop",
         "android"
@@ -96,6 +108,10 @@
       "downloadUrl": "https://github.com/NuclearPlayer/nuclear-plugin-soundcloud/releases/download/v0.3.0/plugin.zip",
       "addedAt": "2026-02-15T00:00:00Z",
       "sha256": "3ec7dbe8c119cd65ab1ecb317a226433ebec68771e909ec03f9663d854477da9",
+      "icon": {
+        "type": "link",
+        "link": "https://a-v2.sndcdn.com/assets/images/sc-icons/favicon-2cadd14bdb.ico"
+      },
       "platforms": [
         "desktop",
         "android"
@@ -119,6 +135,10 @@
       "downloadUrl": "https://github.com/NuclearPlayer/nuclear-plugin-something/releases/download/v0.3.0/plugin.zip",
       "addedAt": "2026-02-15T00:00:00Z",
       "sha256": "a61cbfa54223f6ee3b01f562ac21a060cb4bc3d08a89bb87cb753a571178f4b3",
+      "icon": {
+        "type": "link",
+        "link": "https://storage.googleapis.com/pr-newsroom-wp/1/2023/05/Spotify_Primary_Logo_RGB_Green.png"
+      },
       "platforms": [
         "desktop",
         "android"
@@ -144,6 +164,10 @@
       "downloadUrl": "https://github.com/NuclearPlayer/nuclear-plugin-deezer-dashboard/releases/download/v0.2.1/plugin.zip",
       "addedAt": "2026-02-19T00:00:00Z",
       "sha256": "70580ee64f431df7153ea40ba6b79d55ec9c8e5f9d9ba7f8e5ff6a803d90b738",
+      "icon": {
+        "type": "link",
+        "link": "https://raw.githubusercontent.com/NuclearPlayer/nuclear-plugin-deezer-dashboard/master/assets/icon.png"
+      },
       "platforms": [
         "desktop",
         "android"
@@ -168,6 +192,10 @@
       "downloadUrl": "https://github.com/NuclearPlayer/nuclear-plugin-musicbrainz/releases/download/v0.1.0/plugin.zip",
       "addedAt": "2026-02-22T00:00:00Z",
       "sha256": "8e63733281c7898fe3d648b983215f3a2f487c173fd44ddd3dfe384819ca7209",
+      "icon": {
+        "type": "link",
+        "link": "https://musicbrainz.org/static/images/entity/artist.svg"
+      },
       "platforms": [
         "desktop",
         "android"
@@ -192,6 +220,10 @@
       "downloadUrl": "https://github.com/NuclearPlayer/nuclear-plugin-listenbrainz-dashboard/releases/download/v0.1.0/plugin.zip",
       "addedAt": "2026-02-22T00:00:00Z",
       "sha256": "7d02e23e0e402c499e4334431cba2e80779fd6c7f2420de29d13c618916d3a00",
+      "icon": {
+        "type": "link",
+        "link": "https://listenbrainz.org/static/img/listenbrainz-logo.svg"
+      },
       "platforms": [
         "desktop",
         "android"
@@ -216,6 +248,10 @@
       "downloadUrl": "https://github.com/NuclearPlayer/nuclear-plugin-lastfm/releases/download/v0.2.2/plugin.zip",
       "addedAt": "2026-03-04T00:00:00Z",
       "sha256": "961155e230d7ffbc80ac6d4fc054db23c329d2d10338bd254eb7044450b7898e",
+      "icon": {
+        "type": "link",
+        "link": "https://www.last.fm/static/images/lastfm_avatar_twitter.52a5d69a85ac.png"
+      },
       "platforms": [
         "desktop",
         "android"
@@ -240,6 +276,10 @@
       "downloadUrl": "https://github.com/NuclearPlayer/nuclear-plugin-youtube-playlists/releases/download/v0.1.0/plugin.zip",
       "addedAt": "2026-03-07T00:00:00Z",
       "sha256": "8f32abe85bf27c7f4d82cbb8fbe7dffb0937775664e36ef8631ab6ccc96eb74e",
+      "icon": {
+        "type": "link",
+        "link": "https://www.youtube.com/s/desktop/26a583e4/img/favicon_144x144.png"
+      },
       "platforms": [
         "desktop",
         "android"
@@ -267,6 +307,10 @@
       "downloadUrl": "https://github.com/NuclearPlayer/nuclear-plugin-khinsider/releases/download/v0.1.1/plugin.zip",
       "addedAt": "2026-04-08T00:00:00Z",
       "sha256": "8e9c3e225a30b1d7620f26c6a7db582f537ca4f29fe9b7263d36eadc5adfc35f",
+      "icon": {
+        "type": "link",
+        "link": "https://www.google.com/s2/favicons?domain=khinsider.com&sz=128"
+      },
       "platforms": [
         "desktop",
         "android"
@@ -297,6 +341,10 @@
       "downloadUrl": "https://github.com/chrislueders/nuclear-plugin-omnisource/releases/download/v1.0.1/plugin.zip",
       "addedAt": "2026-05-12T00:00:00Z",
       "sha256": "1ef791a15d22654d49d4ed1609afd93c4f3279efb156f6635ff9a2e5b76cc2a3",
+      "icon": {
+        "type": "link",
+        "link": "https://github.com/chrislueders.png?size=128"
+      },
       "platforms": [
         "desktop",
         "android"
@@ -324,6 +372,10 @@
       "downloadUrl": "https://github.com/dasim427/nuclear-plugin-soundcloud-dashboard/releases/download/v0.6.0/plugin.zip",
       "addedAt": "2026-08-02T00:00:00Z",
       "sha256": "ac49ed5bad7936702820036f3de03ac21621efce1388efd429f9f11ebcbf4a1d",
+      "icon": {
+        "type": "link",
+        "link": "https://a-v2.sndcdn.com/assets/images/sc-icons/favicon-2cadd14bdb.ico"
+      },
       "platforms": [
         "desktop",
         "android"
@@ -351,6 +403,10 @@
       "downloadUrl": "https://github.com/JonyDevProjects/yt-provider/releases/download/v1.1.0/plugin.zip",
       "addedAt": "2026-08-21T00:00:00Z",
       "sha256": "ba8a34051abb9a0588ab0c19bda4c1d28e519fc6f19bcd77b016b5779ddce126",
+      "icon": {
+        "type": "link",
+        "link": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA1MTIgNTEyIiB3aWR0aD0iMTAwJSIgaGVpZ2h0PSIxMDAlIj4KICA8ZGVmcz4KICAgIDwhLS0gQmFja2dyb3VuZCBHcmFkaWVudCAtLT4KICAgIDxsaW5lYXJHcmFkaWVudCBpZD0ibnRCZyIgeDE9IjAlIiB5MT0iMCUiIHgyPSIxMDAlIiB5Mj0iMTAwJSI+CiAgICAgIDxzdG9wIG9mZnNldD0iMCUiIHN0b3AtY29sb3I9IiMxMjE2MUYiIC8+CiAgICAgIDxzdG9wIG9mZnNldD0iNTAlIiBzdG9wLWNvbG9yPSIjMEEwRDE0IiAvPgogICAgICA8c3RvcCBvZmZzZXQ9IjEwMCUiIHN0b3AtY29sb3I9IiMwNTA3MEEiIC8+CiAgICA8L2xpbmVhckdyYWRpZW50PgoKICAgIDwhLS0gWW91VHViZSBDcmltc29uIEdyYWRpZW50IC0tPgogICAgPGxpbmVhckdyYWRpZW50IGlkPSJ5dEdyYWQiIHgxPSIwJSIgeTE9IjAlIiB4Mj0iMTAwJSIgeTI9IjEwMCUiPgogICAgICA8c3RvcCBvZmZzZXQ9IjAlIiBzdG9wLWNvbG9yPSIjRkYxRTI3IiAvPgogICAgICA8c3RvcCBvZmZzZXQ9IjEwMCUiIHN0b3AtY29sb3I9IiNDNDAwMDgiIC8+CiAgICA8L2xpbmVhckdyYWRpZW50PgoKICAgIDwhLS0gTnVjbGVhciBDeWFuL05lb24gR3JhZGllbnQgLS0+CiAgICA8bGluZWFyR3JhZGllbnQgaWQ9Im51Y2xlYXJDeWFuIiB4MT0iMCUiIHkxPSIwJSIgeDI9IjEwMCUiIHkyPSIxMDAlIj4KICAgICAgPHN0b3Agb2Zmc2V0PSIwJSIgc3RvcC1jb2xvcj0iIzAwRjVENCIgLz4KICAgICAgPHN0b3Agb2Zmc2V0PSIxMDAlIiBzdG9wLWNvbG9yPSIjMDBCNEQ4IiAvPgogICAgPC9saW5lYXJHcmFkaWVudD4KCiAgICA8IS0tIEdsb3cgRmlsdGVyIC0tPgogICAgPGZpbHRlciBpZD0ibmVvbkdsb3ciIHg9Ii0yMCUiIHk9Ii0yMCUiIHdpZHRoPSIxNDAlIiBoZWlnaHQ9IjE0MCUiPgogICAgICA8ZmVHYXVzc2lhbkJsdXIgc3RkRGV2aWF0aW9uPSI4IiByZXN1bHQ9ImJsdXIiIC8+CiAgICAgIDxmZU1lcmdlPgogICAgICAgIDxmZU1lcmdlTm9kZSBpbj0iYmx1ciIgLz4KICAgICAgICA8ZmVNZXJnZU5vZGUgaW49IlNvdXJjZUdyYXBoaWMiIC8+CiAgICAgIDwvZmVNZXJnZT4KICAgIDwvZmlsdGVyPgoKICAgIDwhLS0gU2hhZG93IGZvciBDZW50ZXIgU2hpZWxkIC0tPgogICAgPGZpbHRlciBpZD0iY2VudGVyU2hhZG93IiB4PSItMjAlIiB5PSItMjAlIiB3aWR0aD0iMTQwJSIgaGVpZ2h0PSIxNDAlIj4KICAgICAgPGZlRHJvcFNoYWRvdyBkeD0iMCIgZHk9IjEyIiBzdGREZXZpYXRpb249IjE2IiBmbG9vZC1jb2xvcj0iIzAwMDAwMCIgZmxvb2Qtb3BhY2l0eT0iMC42IiAvPgogICAgPC9maWx0ZXI+CiAgPC9kZWZzPgoKICA8IS0tIFNxdWlyY2xlIEJhc2UgQ2FudmFzIC0tPgogIDxyZWN0IHg9IjI0IiB5PSIyNCIgd2lkdGg9IjQ2NCIgaGVpZ2h0PSI0NjQiIHJ4PSIxMDgiIGZpbGw9InVybCgjbnRCZykiIHN0cm9rZT0iIzFGMjkzRCIgc3Ryb2tlLXdpZHRoPSI0IiAvPgoKICA8IS0tIE51Y2xlYXIgQXRvbWljIE9yYml0IDEgKEFuZ2xlIDMwIGRlZykgLS0+CiAgPGcgdHJhbnNmb3JtPSJyb3RhdGUoMzAgMjU2IDI1NikiIGZpbHRlcj0idXJsKCNuZW9uR2xvdykiPgogICAgPGVsbGlwc2UgY3g9IjI1NiIgY3k9IjI1NiIgcng9IjE4OCIgcnk9IjY0IiBmaWxsPSJub25lIiBzdHJva2U9InVybCgjbnVjbGVhckN5YW4pIiBzdHJva2Utd2lkdGg9IjgiIG9wYWNpdHk9IjAuODUiIHN0cm9rZS1kYXNoYXJyYXk9IjI0IDEyIiAvPgogICAgPCEtLSBFbGVjdHJvbiBQYXJ0aWNsZSAtLT4KICAgIDxjaXJjbGUgY3g9IjQ0NCIgY3k9IjI1NiIgcj0iMTAiIGZpbGw9IiMwMEY1RDQiIC8+CiAgICA8Y2lyY2xlIGN4PSI0NDQiIGN5PSIyNTYiIHI9IjE2IiBmaWxsPSIjMDBGNUQ0IiBvcGFjaXR5PSIwLjMiIC8+CiAgPC9nPgoKICA8IS0tIE51Y2xlYXIgQXRvbWljIE9yYml0IDIgKEFuZ2xlIC0zMCBkZWcpIC0tPgogIDxnIHRyYW5zZm9ybT0icm90YXRlKC0zMCAyNTYgMjU2KSIgZmlsdGVyPSJ1cmwoI25lb25HbG93KSI+CiAgICA8ZWxsaXBzZSBjeD0iMjU2IiBjeT0iMjU2IiByeD0iMTg4IiByeT0iNjQiIGZpbGw9Im5vbmUiIHN0cm9rZT0idXJsKCNudWNsZWFyQ3lhbikiIHN0cm9rZS13aWR0aD0iOCIgb3BhY2l0eT0iMC44NSIgc3Ryb2tlLWRhc2hhcnJheT0iMjQgMTIiIC8+CiAgICA8IS0tIEVsZWN0cm9uIFBhcnRpY2xlIC0tPgogICAgPGNpcmNsZSBjeD0iNjgiIGN5PSIyNTYiIHI9IjEwIiBmaWxsPSIjMDBGNUQ0IiAvPgogICAgPGNpcmNsZSBjeD0iNjgiIGN5PSIyNTYiIHI9IjE2IiBmaWxsPSIjMDBGNUQ0IiBvcGFjaXR5PSIwLjMiIC8+CiAgPC9nPgoKICA8IS0tIE51Y2xlYXIgQXRvbWljIE9yYml0IDMgKEhvcml6b250YWwgOTAgZGVnKSAtLT4KICA8ZyB0cmFuc2Zvcm09InJvdGF0ZSg5MCAyNTYgMjU2KSIgZmlsdGVyPSJ1cmwoI25lb25HbG93KSI+CiAgICA8ZWxsaXBzZSBjeD0iMjU2IiBjeT0iMjU2IiByeD0iMTg4IiByeT0iNjQiIGZpbGw9Im5vbmUiIHN0cm9rZT0idXJsKCNudWNsZWFyQ3lhbikiIHN0cm9rZS13aWR0aD0iOCIgb3BhY2l0eT0iMC40IiAvPgogIDwvZz4KCiAgPCEtLSBDZW50ZXIgWW91VHViZSBUdWJlIEJhZGdlIChSb3VuZGVkIFJlY3QpIC0tPgogIDxyZWN0IHg9IjE0NCIgeT0iMTY4IiB3aWR0aD0iMjI0IiBoZWlnaHQ9IjE3NiIgcng9IjQ4IiBmaWxsPSJ1cmwoI3l0R3JhZCkiIGZpbHRlcj0idXJsKCNjZW50ZXJTaGFkb3cpIiBzdHJva2U9IiNGRkZGRkYiIHN0cm9rZS13aWR0aD0iMyIgc3Ryb2tlLW9wYWNpdHk9IjAuMTUiIC8+CgogIDwhLS0gUGxheSBUcmlhbmdsZSBTeW1ib2wgLS0+CiAgPHBhdGggZD0iTSAyMzAgMjE2IEwgMzAyIDI1NiBMIDIzMCAyOTYgWiIgZmlsbD0iI0ZGRkZGRiIgLz4KCiAgPCEtLSBOdWNsZWFyIENvcmUgRW5lcmd5IERvdHMgKFRvcCBhbmQgQm90dG9tKSAtLT4KICA8Y2lyY2xlIGN4PSIyNTYiIGN5PSIxMTYiIHI9IjYiIGZpbGw9IiMwMEY1RDQiIG9wYWNpdHk9IjAuOCIgLz4KICA8Y2lyY2xlIGN4PSIyNTYiIGN5PSIzOTYiIHI9IjYiIGZpbGw9IiMwMEY1RDQiIG9wYWNpdHk9IjAuOCIgLz4KPC9zdmc+Cg=="
+      },
       "platforms": [
         "desktop",
         "android"
@@ -374,6 +430,10 @@
       "downloadUrl": "https://github.com/NuclearPlayer/nuclear-plugin-lrclib/releases/download/v0.1.0/plugin.zip",
       "addedAt": "2026-10-05T00:00:00Z",
       "sha256": "e2ef891de02d2b9e330bd83deeab61537ad590d94381c27b2c0678e1b2884a98",
+      "icon": {
+        "type": "link",
+        "link": "https://raw.githubusercontent.com/NuclearPlayer/nuclear-plugin-lrclib/master/assets/icon.png"
+      },
       "platforms": [
         "desktop",
         "android"
@@ -399,6 +459,10 @@
       "downloadUrl": "https://github.com/NuclearPlayer/nuclear-plugin-kugou/releases/download/v0.1.1/plugin.zip",
       "addedAt": "2026-10-05T00:00:00Z",
       "sha256": "2e41866da158cf41253772a5ec292d9f151d417b0d530efabed4820075111d6f",
+      "icon": {
+        "type": "link",
+        "link": "https://raw.githubusercontent.com/NuclearPlayer/nuclear-plugin-kugou/master/assets/icon.png"
+      },
       "platforms": [
         "desktop",
         "android"
@@ -423,6 +487,10 @@
       "version": "0.1.0",
       "downloadUrl": "https://github.com/NuclearPlayer/nuclear-plugin-lrc-red/releases/download/v0.1.0/plugin.zip",
       "sha256": "57cacd50e674ebce98be1cc3f11bfdc3d42fcec35d6216273d26734ce5d1d94c",
+      "icon": {
+        "type": "link",
+        "link": "https://raw.githubusercontent.com/NuclearPlayer/nuclear-plugin-lrc-red/master/assets/icon.png"
+      },
       "platforms": [
         "desktop",
         "android"
@@ -447,6 +515,10 @@
       "version": "0.1.0",
       "downloadUrl": "https://github.com/NuclearPlayer/nuclear-plugin-qq-music/releases/download/v0.1.0/plugin.zip",
       "sha256": "f2c7d1363222f9e765c38f39f17c9dcff316d404df77442d8380d17412e9cc83",
+      "icon": {
+        "type": "link",
+        "link": "https://raw.githubusercontent.com/NuclearPlayer/nuclear-plugin-qq-music/master/assets/icon.png"
+      },
       "platforms": [
         "desktop",
         "android"
@@ -473,6 +545,10 @@
       "version": "1.0.0",
       "downloadUrl": "https://github.com/NuclearPlayer/nuclear-plugin-monochrome/releases/download/v1.0.0/plugin.zip",
       "sha256": "5eb0775cd4ed3937ac4d85552bc6a18f16d363cc66c4f951256b57e46843ae17",
+      "icon": {
+        "type": "link",
+        "link": "https://raw.githubusercontent.com/NuclearPlayer/nuclear-plugin-monochrome/master/assets/icon.png"
+      },
       "platforms": [
         "desktop",
         "android"
@@ -498,6 +574,10 @@
       "downloadUrl": "https://github.com/EvgenchikS2/Nuclear_Player_txt_queue/releases/download/v1.0.2/plugin.zip",
       "addedAt": "2026-10-03T00:00:00Z",
       "sha256": "895e06f9195df7e1ab6602f397117f07e6d66c1a8cc34189713c638fd4cfb8f4",
+      "icon": {
+        "type": "link",
+        "link": "https://github.com/EvgenchikS2.png?size=128"
+      },
       "platforms": [
         "desktop",
         "android"
@@ -530,6 +610,10 @@
       "version": "0.6.2",
       "downloadUrl": "https://github.com/cbrunie/nuclear-plugin-subsonic/releases/download/v0.6.2/plugin.zip",
       "sha256": "d1efdb923d8e107d034361b1934058508b034299f7171006e4c60d9f71d356be",
+      "icon": {
+        "type": "link",
+        "link": "https://raw.githubusercontent.com/cbrunie/nuclear-plugin-subsonic/main/icon.png"
+      },
       "platforms": [
         "desktop",
         "android"
@@ -555,7 +639,41 @@
         "desktop",
         "android"
       ],
-      "addedAt": "2026-12-04T22:24:18.323Z"
+      "addedAt": "2026-12-04T22:24:18.323Z",
+      "icon": {
+        "type": "link",
+        "link": "https://sonariumapp.github.io/sonarium.svg"
+      }
+    },
+    {
+      "id": "nuclear-plugin-apple-artwork",
+      "name": "Apple Music Artwork",
+      "description": "high-resolution album artwork and album details from apple music / itunes.",
+      "author": "sonariumapp",
+      "repo": "sonariumapp/nuclear-plugin-apple-artwork",
+      "category": "metadata",
+      "categories": [
+        "metadata"
+      ],
+      "tags": [
+        "artwork",
+        "apple-music",
+        "itunes",
+        "metadata"
+      ],
+      "version": "1.2.0",
+      "downloadUrl": "https://github.com/sonariumapp/nuclear-plugin-apple-artwork/releases/download/v1.2.0/plugin.zip",
+      "addedAt": "2026-12-07T00:00:00Z",
+      "sha256": "d09d5782293dd963a84f47c00fa6fa83e62d9e0d8280345b1560edab3fe438ab",
+      "androidReady": true,
+      "platforms": [
+        "desktop",
+        "android"
+      ],
+      "icon": {
+        "type": "link",
+        "link": "https://raw.githubusercontent.com/sonariumapp/nuclear-plugin-apple-artwork/main/assets/icon.svg"
+      }
     }
   ]
 }

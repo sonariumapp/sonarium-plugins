@@ -38,6 +38,11 @@ Your plugin's `package.json` must include these fields:
 | `icon`        | No       | Plugin icon. Currently only `{"type": "link", "link": "url"}` is supported |
 | `permissions` | No       | Informational list of permissions the plugin uses                          |
 
+The registry entry can declare the same `icon` shape. The app prefers the
+registry icon over the manifest icon, so a curated URL can fix an icon without
+a new plugin release. Keep `nuclear.icon` in `package.json` as the fallback for
+dev installs and older clients.
+
 ### Example package.json
 
 ```json

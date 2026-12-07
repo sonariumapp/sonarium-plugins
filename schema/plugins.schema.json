@@ -80,6 +80,23 @@
           "description": "Github repository in owner/repo format",
           "pattern": "^[a-zA-Z0-9_.-]+/[a-zA-Z0-9_.-]+$"
         },
+        "icon": {
+          "type": "object",
+          "description": "Curated plugin icon. The app prefers this over the icon in the plugin manifest.",
+          "required": ["type", "link"],
+          "additionalProperties": false,
+          "properties": {
+            "type": {
+              "type": "string",
+              "const": "link"
+            },
+            "link": {
+              "type": "string",
+              "description": "Image URL or data URI",
+              "minLength": 1
+            }
+          }
+        },
         "category": {
           "type": "string",
           "description": "Plugin category",

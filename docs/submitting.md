@@ -54,6 +54,10 @@ The `plugin.zip` should contain your built plugin files at the root level.
   "description": "A short description (max 200 chars)",
   "author": "your-github-username",
   "repo": "your-username/your-plugin-repo",
+  "icon": {
+    "type": "link",
+    "link": "https://example.com/icon.png"
+  },
   "category": "metadata",
   "tags": ["optional", "searchable", "tags"],
   "addedAt": "2026-01-25"
@@ -64,6 +68,9 @@ Important:
 - `id` must match the `name` field in your plugin's `package.json`
 - `category` must match the `nuclear.category` in your `package.json`
 - `addedAt` should be today's date in `YYYY-MM-DD` format
+- `icon` is optional, but the curated registry expects one. Use a square PNG or
+  SVG with a stable URL; the app falls back to the manifest icon and then a
+  monogram when it is missing or fails to load.
 - Do not add `version`, `downloadUrl`, or `sha256`. The registry adds them automatically after we merge your plugin.
 
 ## Step 4: Submit a Pull Request
