@@ -666,10 +666,10 @@
         "itunes",
         "metadata"
       ],
-      "version": "1.2.0",
-      "downloadUrl": "https://github.com/sonariumapp/sonarium-plugin-apple-artwork/releases/download/v1.2.0/plugin.zip",
+      "version": "1.2.1",
+      "downloadUrl": "https://github.com/sonariumapp/sonarium-plugin-apple-artwork/releases/download/v1.2.1/plugin.zip",
       "addedAt": "2026-12-07T00:00:00Z",
-      "sha256": "d09d5782293dd963a84f47c00fa6fa83e62d9e0d8280345b1560edab3fe438ab",
+      "sha256": "94abb3010c7def9ad704a0ef49ea89c90500b3b58f13e39e9dd7b21fcf7c09bb",
       "androidReady": true,
       "platforms": [
         "desktop",
@@ -695,10 +695,10 @@
         "playlists",
         "import"
       ],
-      "version": "1.0.0",
-      "downloadUrl": "https://github.com/sonariumapp/sonarium-plugin-spotify-playlist/releases/download/v1.0.0/plugin.zip",
+      "version": "1.0.1",
+      "downloadUrl": "https://github.com/sonariumapp/sonarium-plugin-spotify-playlist/releases/download/v1.0.1/plugin.zip",
       "addedAt": "2026-12-08T00:00:00Z",
-      "sha256": "04b0e4bbf372ba804f60ead2363d269d093e437a4274d35e143356d2b3f16091",
+      "sha256": "2a7ca533a96205ee15338b6b094d854c92863eefc6a0423a7fa5eda0d548b8f2",
       "androidReady": true,
       "platforms": [
         "desktop",
@@ -724,10 +724,10 @@
         "playlists",
         "import"
       ],
-      "version": "1.0.0",
-      "downloadUrl": "https://github.com/sonariumapp/sonarium-plugin-deezer-playlist/releases/download/v1.0.0/plugin.zip",
+      "version": "1.0.1",
+      "downloadUrl": "https://github.com/sonariumapp/sonarium-plugin-deezer-playlist/releases/download/v1.0.1/plugin.zip",
       "addedAt": "2026-12-08T00:00:00Z",
-      "sha256": "e168bab12c77175cd73380105bbb38b6e632d369bbbffd887e27ae9965a4e5c3",
+      "sha256": "1fe9272b1672136881673343835944c773b88d8d47d2744418f3a54a7ae7da0b",
       "androidReady": true,
       "platforms": [
         "desktop",
@@ -753,10 +753,10 @@
         "playlists",
         "import"
       ],
-      "version": "1.0.0",
-      "downloadUrl": "https://github.com/sonariumapp/sonarium-plugin-apple-playlist/releases/download/v1.0.0/plugin.zip",
+      "version": "1.0.1",
+      "downloadUrl": "https://github.com/sonariumapp/sonarium-plugin-apple-playlist/releases/download/v1.0.1/plugin.zip",
       "addedAt": "2026-12-08T00:00:00Z",
-      "sha256": "92787fb84301528fbc6e3d29e7cd9f6683de214939a2223fcf8963f98fdc07bc",
+      "sha256": "b69c3e25bd64ebd30045a651dc426c4cdd99fa4156c847db05575244bd30cbdb",
       "androidReady": true,
       "platforms": [
         "desktop",
