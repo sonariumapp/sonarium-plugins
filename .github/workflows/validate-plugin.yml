@@ -36,6 +36,9 @@ jobs:
       - name: Validate schema
         run: pnpm validate
 
+      - name: Audit icons and hashes
+        run: pnpm audit
+
       - name: Check new/modified plugins
         if: github.event_name == 'pull_request'
         env:
