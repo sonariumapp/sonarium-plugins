@@ -651,6 +651,59 @@
       }
     },
     {
+      "id": "sonarium-plugin-e2e-sync",
+      "name": "E2E Encrypted Sync",
+      "description": "End-to-end encrypted (AES-256-GCM) playlist and favorites sync for Sonarium.",
+      "author": "ivan-petrovich1",
+      "repo": "sonariumapp/sonarium-community-plugins",
+      "category": "playlists",
+      "categories": [
+        "playlists"
+      ],
+      "tags": [
+        "sync",
+        "encryption"
+      ],
+      "version": "0.1.0",
+      "downloadUrl": "https://git.cafe/api/repos/sonariumapp/sonarium-community-plugins/raw?ref=main&path=dist/sonarium-plugin-e2e-sync/0.1.0/plugin.zip",
+      "sha256": "99661c173dd8dec72fe5b4125793cb58c906ed1ba8ae431f38cd62ab99bc0ff8",
+      "platforms": [
+        "desktop"
+      ],
+      "addedAt": "2026-12-08T22:43:50.535Z",
+      "icon": {
+        "type": "link",
+        "link": "https://raw.githubusercontent.com/sonariumapp/sonarium-community-plugins/main/submissions/sonarium-plugin-e2e-sync/assets/icon.svg"
+      }
+    },
+    {
+      "id": "sonarium-plugin-spotify-public-sync",
+      "name": "Spotify Public Playlist Sync",
+      "description": "Import and sync public Spotify playlists into Sonarium without OAuth or accounts.",
+      "author": "ivan-petrovich1",
+      "repo": "sonariumapp/sonarium-community-plugins",
+      "category": "playlists",
+      "categories": [
+        "playlists"
+      ],
+      "tags": [
+        "spotify",
+        "playlists"
+      ],
+      "version": "0.1.0",
+      "downloadUrl": "https://git.cafe/api/repos/sonariumapp/sonarium-community-plugins/raw?ref=main&path=dist/sonarium-plugin-spotify-public-sync/0.1.0/plugin.zip",
+      "sha256": "6a8c8d69369d86eeb17f1b2dd78ef014726e287981a73d79bf5471c6781cd634",
+      "platforms": [
+        "desktop",
+        "android"
+      ],
+      "addedAt": "2026-12-08T22:43:50.535Z",
+      "icon": {
+        "type": "link",
+        "link": "https://raw.githubusercontent.com/sonariumapp/sonarium-community-plugins/main/submissions/sonarium-plugin-spotify-public-sync/assets/icon.svg"
+      }
+    },
+    {
       "id": "nuclear-plugin-apple-artwork",
       "name": "Apple Music Artwork",
       "description": "high-resolution album artwork and album details from apple music / itunes.",
