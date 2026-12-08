@@ -39,6 +39,9 @@ jobs:
       - name: Audit icons and hashes
         run: pnpm audit:registry
 
+      - name: Verify the registry signature
+        run: pnpm verify:registry
+
       - name: Check new/modified plugins
         if: github.event_name == 'pull_request'
         env:

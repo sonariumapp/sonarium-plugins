@@ -7,7 +7,9 @@
     "validate": "tsx scripts/validate.ts",
     "check-plugins": "tsx scripts/check-plugins.ts",
     "update-versions": "tsx scripts/update-versions.ts",
-    "audit:registry": "node scripts/audit-registry.mjs"
+    "audit:registry": "node scripts/audit-registry.mjs",
+    "sign:registry": "node scripts/sign-registry.mjs",
+    "verify:registry": "node scripts/verify-signature.mjs"
   },
   "devDependencies": {
     "@types/node": "^22.10.2",
