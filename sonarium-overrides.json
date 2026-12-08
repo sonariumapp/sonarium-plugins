@@ -100,31 +100,36 @@
       "icon": {
         "type": "link",
         "link": "https://raw.githubusercontent.com/NuclearPlayer/nuclear-plugin-lrclib/master/assets/icon.png"
-      }
+      },
+      "category": "lyrics"
     },
     "nuclear-plugin-kugou": {
       "icon": {
         "type": "link",
         "link": "https://raw.githubusercontent.com/NuclearPlayer/nuclear-plugin-kugou/master/assets/icon.png"
-      }
+      },
+      "category": "lyrics"
     },
     "nuclear-plugin-lrc-red": {
       "icon": {
         "type": "link",
         "link": "https://raw.githubusercontent.com/NuclearPlayer/nuclear-plugin-lrc-red/master/assets/icon.png"
-      }
+      },
+      "category": "lyrics"
     },
     "nuclear-plugin-qq-music": {
       "icon": {
         "type": "link",
         "link": "https://raw.githubusercontent.com/NuclearPlayer/nuclear-plugin-qq-music/master/assets/icon.png"
-      }
+      },
+      "category": "lyrics"
     },
     "nuclear-plugin-monochrome": {
       "icon": {
         "type": "link",
         "link": "https://raw.githubusercontent.com/NuclearPlayer/nuclear-plugin-monochrome/master/assets/icon.png"
-      }
+      },
+      "category": "metadata"
     },
     "nuclear-txt-queue": {
       "icon": {

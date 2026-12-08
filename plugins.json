@@ -434,6 +434,7 @@
         "type": "link",
         "link": "https://raw.githubusercontent.com/NuclearPlayer/nuclear-plugin-lrclib/master/assets/icon.png"
       },
+      "category": "lyrics",
       "platforms": [
         "desktop",
         "android"
@@ -463,6 +464,7 @@
         "type": "link",
         "link": "https://raw.githubusercontent.com/NuclearPlayer/nuclear-plugin-kugou/master/assets/icon.png"
       },
+      "category": "lyrics",
       "platforms": [
         "desktop",
         "android"
@@ -491,6 +493,7 @@
         "type": "link",
         "link": "https://raw.githubusercontent.com/NuclearPlayer/nuclear-plugin-lrc-red/master/assets/icon.png"
       },
+      "category": "lyrics",
       "platforms": [
         "desktop",
         "android"
@@ -519,6 +522,7 @@
         "type": "link",
         "link": "https://raw.githubusercontent.com/NuclearPlayer/nuclear-plugin-qq-music/master/assets/icon.png"
       },
+      "category": "lyrics",
       "platforms": [
         "desktop",
         "android"
@@ -549,6 +553,7 @@
         "type": "link",
         "link": "https://raw.githubusercontent.com/NuclearPlayer/nuclear-plugin-monochrome/master/assets/icon.png"
       },
+      "category": "metadata",
       "platforms": [
         "desktop",
         "android"
