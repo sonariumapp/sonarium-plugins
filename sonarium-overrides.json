@@ -10,7 +10,8 @@
     "nuclear-plugin-spotify-account-sync",
     "nuclear-plugin-spotify-home",
     "nuclear-plugin-youtube-liked-songs-sync",
-    "nuclear-plugin-lastfm"
+    "nuclear-plugin-lastfm",
+    "nuclear-plugin-monochrome"
   ],
   "patch": {
     "nuclear-plugin-youtube": {
