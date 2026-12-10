@@ -105,9 +105,9 @@ const run = async () => {
     .map(applyOverride)
     .filter((p) => required(p) || (console.warn(`skip invalid: ${p.id}`), false));
 
-  const localOnly = (localRegistry.plugins ?? []).filter(
-    (p) => !upstreamIds.has(p.id) && !ignored.has(p.id),
-  );
+  const localOnly = (localRegistry.plugins ?? [])
+    .filter((p) => !upstreamIds.has(p.id) && !ignored.has(p.id))
+    .map(applyOverride);
   const builtinEntries = (builtins.plugins ?? []).map(applyOverride);
   const communityPlugins = (community.plugins ?? [])
     .filter((p) => !ignored.has(p.id))

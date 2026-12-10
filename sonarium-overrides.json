@@ -143,6 +143,15 @@
         "type": "link",
         "link": "https://sonariumapp.github.io/sonarium.svg"
       }
+    },
+    "nuclear-plugin-spotify-playlist": {
+      "author": "Sonarium"
+    },
+    "nuclear-plugin-deezer-playlist": {
+      "author": "Sonarium"
+    },
+    "nuclear-plugin-apple-playlist": {
+      "author": "Sonarium"
     }
   },
   "add": []
