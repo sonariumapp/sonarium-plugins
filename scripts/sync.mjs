@@ -49,7 +49,7 @@ const required = (p) =>
 
 const fetchCommunity = async () => {
   try {
-    const res = await fetch(COMMUNITY_RAW, {
+    const res = await fetch(`${COMMUNITY_RAW}?t=${Date.now()}`, {
       headers: { 'User-Agent': 'sonarium-plugins-sync' },
       signal: AbortSignal.timeout(15000),
     });
@@ -66,7 +66,7 @@ const fetchCommunity = async () => {
 };
 
 const fetchUpstream = async () => {
-  const res = await fetch(UPSTREAM_RAW, {
+  const res = await fetch(`${UPSTREAM_RAW}?t=${Date.now()}`, {
     headers: { 'User-Agent': 'sonarium-plugins-sync' },
     signal: AbortSignal.timeout(15000),
   });
