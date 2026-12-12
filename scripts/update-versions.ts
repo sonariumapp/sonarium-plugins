@@ -6,6 +6,13 @@ import type { Plugin, PluginRegistry } from "./lib/types";
 type UpdateResult = { plugin: Plugin; failed: boolean };
 
 async function updatePlugin(registry: PluginRegistry, plugin: Plugin): Promise<UpdateResult> {
+  // Community-distributed plugins ship through community-plugins.json and the
+  // community registry, not per-plugin GitHub releases. There is no release to
+  // follow here, so do not fail the whole scheduled run on them.
+  if (plugin.repo === "sonariumapp/sonarium-community-plugins") {
+    console.log(`${plugin.id}: Community-distributed, skipping release update`);
+    return { plugin, failed: false };
+  }
   try {
     const release = getLatestRelease(plugin.repo);
 
