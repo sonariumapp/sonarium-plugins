@@ -1,10 +1,11 @@
 # sonarium-plugins
 
-the plugin registry for the sonarium android app. the app reads
-`plugins.json` from here through jsdelivr.
+the plugin registry for the sonarium android app. the app reads signed
+`plugins.json` + `plugins.json.sig` from git.cafe first, with raw github as the
+fallback.
 
 what's in it
-- builtins.json — plugins bundled inside the app itself. they show up first in the marketplace and are auto-updated from this registry
+- builtins.json — first-party entries merged first. they are not hardcoded in the app and are auto-updated from this registry
 - upstream nuclear plugins — synced every 6 hours from NuclearPlayer/plugin-registry by the sync bot
 - sonarium-overrides.json — ignore/patch/add control for the sync bot
 

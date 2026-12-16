@@ -36,7 +36,25 @@ Your plugin's `package.json` must include these fields:
 | `displayName` | No       | Human-readable name shown to users. Falls back to `name` if not set        |
 | `category`    | Yes      | One of: `streaming`, `metadata`, `lyrics`, `scrobbling`, `ui`, `other`     |
 | `icon`        | No       | Plugin icon. Currently only `{"type": "link", "link": "url"}` is supported |
-| `permissions` | No       | Informational list of permissions the plugin uses                          |
+| `permissions` | No       | Capabilities the plugin requests; enforced by Sonarium from 1.0.5         |
+
+### Permissions
+
+`nuclear.permissions` is enforced by the Sonarium host, not informational:
+
+- `network` or `network:*` allows unrestricted `api.Http.fetch`.
+- `network:api.example.com,*.cover.example` scopes network access to those
+  hosts. Loopback is always allowed for the local stream server; ports are
+  ignored.
+- Domain grants: `library`, `history`, `favorites`, `playlists`, `downloads`,
+  `storage`, `credentials`, `shell`. `history:read` is treated as `history`.
+- An empty or missing list is legacy full access for existing registry plugins
+  that serialize `"permissions": []`, with a warning logged.
+- New plugins should declare only the capabilities they use, or `["none"]` to
+  opt into default-deny.
+
+`api.Ytdlp` needs unrestricted `network`. Unknown permissions are ignored for
+grants and reported as manifest warnings.
 
 The registry entry can declare the same `icon` shape. The app prefers the
 registry icon over the manifest icon, so a curated URL can fix an icon without
