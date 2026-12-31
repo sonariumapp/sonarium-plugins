@@ -532,7 +532,7 @@
     {
       "id": "nuclear-plugin-subsonic",
       "name": "Subsonic",
-      "description": "Your Subsonic/OpenSubsonic library (Navidrome, Gonic, Airsonic…): search, streaming, lyrics, dashboard, discovery, synced playlists and favorites, scrobbling.",
+      "description": "Your Subsonic/OpenSubsonic library (Navidrome, Gonic, Airsonic\u2026): search, streaming, lyrics, dashboard, discovery, synced playlists and favorites, scrobbling.",
       "author": "cbrunie",
       "repo": "cbrunie/nuclear-plugin-subsonic",
       "category": "streaming",
@@ -725,9 +725,9 @@
         "fluxer",
         "stoat"
       ],
-      "version": "0.2.1",
-      "downloadUrl": "https://git.cafe/api/repos/sonariumapp/sonarium-community-plugins/raw?ref=main&path=dist/sonarium-plugin-mobile-rpc/0.2.1/plugin.zip",
-      "sha256": "b882c6900dbab15a5876c756fa164386b2de7e79571c2a383f8559f20dc1c2c7",
+      "version": "0.2.2",
+      "downloadUrl": "https://git.cafe/api/repos/sonariumapp/sonarium-community-plugins/raw?ref=main&path=dist/sonarium-plugin-mobile-rpc/0.2.2/plugin.zip",
+      "sha256": "65d79e7f252babc31281336fa7b1acb9756b3d40148ff07c8d1172ef9d8dbdb1",
       "platforms": [
         "android"
       ],
