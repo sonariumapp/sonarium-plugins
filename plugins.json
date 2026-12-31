@@ -566,6 +566,61 @@
       ]
     },
     {
+      "id": "nuclear-plugin-jiosaavn",
+      "name": "JioSaavn",
+      "description": "High-quality (up to 320 kbps) streaming from JioSaavn with fast resolution and YouTube fallback. Includes metadata search, album/artist pages, lyrics, playlist import, dashboard, and discovery.",
+      "author": "Sosuke-Kyouma",
+      "repo": "Sosuke-Kyouma/nuclear-plugin-jiosaavn",
+      "category": "streaming",
+      "categories": [
+        "streaming",
+        "metadata",
+        "lyrics",
+        "playlists",
+        "dashboard",
+        "discovery"
+      ],
+      "tags": [
+        "jiosaavn",
+        "saavn",
+        "indian-music",
+        "streaming",
+        "yt-dlp"
+      ],
+      "addedAt": "2026-12-18T00:00:00Z",
+      "version": "0.1.0",
+      "downloadUrl": "https://github.com/Sosuke-Kyouma/nuclear-plugin-jiosaavn/releases/download/v0.1.0/plugin.zip",
+      "sha256": "501a9ba0020ba33f5de56f0ca9f9c7a3e8dc627fb9fa75382a2b5f46465cbaf2",
+      "platforms": [
+        "desktop",
+        "android"
+      ]
+    },
+    {
+      "id": "nuclear-plugin-wrapped",
+      "name": "Wrapped",
+      "description": "Year in review of your listening history",
+      "author": "nukeop",
+      "repo": "NuclearPlayer/nuclear-plugin-wrapped",
+      "categories": [
+        "other"
+      ],
+      "tags": [
+        "wrapped",
+        "year-in-review",
+        "listening-history",
+        "stats"
+      ],
+      "addedAt": "2026-12-26T00:00:00Z",
+      "version": "0.1.1",
+      "downloadUrl": "https://github.com/NuclearPlayer/nuclear-plugin-wrapped/releases/download/v0.1.1/plugin.zip",
+      "sha256": "60d8cef7b54119e8481c58cc1452c6fee3bae62fbcbd0c0666f76c973731b482",
+      "platforms": [
+        "desktop",
+        "android"
+      ]
+    },
+    {
       "id": "nuclear-plugin-hello-world",
       "name": "Hello World",
       "description": "Minimal Sonarium plugin used as a working example.",
